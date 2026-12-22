@@ -1,5 +1,7 @@
 # PowerShell Scanners
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 ## Table of Contents
 
 * [Downloading](#downloading)
